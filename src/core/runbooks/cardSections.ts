@@ -23,7 +23,19 @@ import { runbookPath } from "./runbookFiles";
  * The languages a runbook's foot words may come in: the app's catalog
  * languages, never a pseudo-language (docs/i18n.md, "The shipped languages").
  */
-const WORD_LANGUAGES = ["en", "ar", "de", "es", "fr", "ja", "ko", "pt-BR", "zh-Hans", "zh-Hant"];
+const WORD_LANGUAGES = [
+  "en",
+  "ar",
+  "cs",
+  "de",
+  "es",
+  "fr",
+  "ja",
+  "ko",
+  "pt-BR",
+  "zh-Hans",
+  "zh-Hant",
+];
 const PLURAL_FORMS = ["zero", "one", "two", "few", "many", "other"] as const;
 
 type Message =

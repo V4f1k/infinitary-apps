@@ -386,7 +386,7 @@ Ran the meter's unit tests three times\\.`);
       "Loading a saved meter reading gives back exactly the reading that was saved, unit included. Property test: 2,000 cases tried.",
     );
     expect(Object.keys(one?.foot?.value ?? {}).sort()).toEqual(
-      ["ar", "de", "en", "es", "fr", "ja", "ko", "pt-BR", "zh-Hans", "zh-Hant"].sort(),
+      ["ar", "cs", "de", "en", "es", "fr", "ja", "ko", "pt-BR", "zh-Hans", "zh-Hant"].sort(),
     );
   });
 
